@@ -1,0 +1,6 @@
+admin,Admin
+dr_ahmad,Doctor
+nurse_mahdiath,Nurse
+receptionist_kosuke,Receptionist
+talha_hafeez,Patient
+tabish_ahmad,Patient
